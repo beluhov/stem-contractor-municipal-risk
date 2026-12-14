@@ -361,3 +361,13 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+data/raw/
+.ipynb_checkpoints/
+.virtual_documents/
+.venv/
+venv/
+env/
+.env
+.DS_Store
+Thumbs.db
+desktop.ini
