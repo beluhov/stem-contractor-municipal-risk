@@ -1,17 +1,17 @@
 ﻿What was checked,Result,95% interval,Criterion,Criterion met
-"Test 1 (ISUN + FOI, with control): Riskier schools are inspected more often",OR 1.05 (q = 0.346),0.955 to 1.16,q below 0.05 after correction for the 7 computed tests,no
-"Test 2 (ISUN + FOI, with control): The riskier contractor in a school is the named one (33 schools, 38 pairs)",OR 1.35 (q = 0.852),1.04 to 233,q below 0.05 after correction for the 7 computed tests,no
-"Test 3 (ISUN + FOI, with control): Number of substantive violations",Rate ratio 1.44 (q = 1.65e-24),1.34 to 1.54,q below 0.05 after correction for the 7 computed tests,yes
-"Test 4 (ISUN + FOI, with control): Risk differs between municipality sizes",eta2_H 0.452 (q = 4.06e-25),0.38 to 0.535,q below 0.05 after correction for the 7 computed tests,yes
-"Test 5 (ISUN + FOI, with control): Wrong procurement procedure in the top fifth of risk",Mantel–Haenszel OR 2.12 (q = 0.259),0.834 to 5.41,q below 0.05 after correction for the 7 computed tests,no
-"Test 6 (ISUN + FOI, with control): Restrictive technical specifications",OR 1.59 (q = 0.000242),1.25 to 2.01,q below 0.05 after correction for the 7 computed tests,yes
-"Test 7 (ISUN + FOI, with control): Restrictive selection criteria",OR 2.03 (q = 3.85e-06),1.52 to 2.71,q below 0.05 after correction for the 7 computed tests,yes
+"Test 1 (ISUN + FOI, with control): Riskier schools are inspected more often",OR 1.33 (q = 0.000351),1.16 to 1.52,q below 0.05 after correction for the 7 computed tests,yes
+"Test 2 (ISUN + FOI, with control): The riskier contractor in a school is the named one (33 schools, 38 pairs)",OR 2.5 (q = 0.842),1.78 to 7.18e+07,q below 0.05 after correction for the 7 computed tests,no
+"Test 3 (ISUN + FOI, with control): Number of substantive violations",Rate ratio 1.05 (q = 0.752),0.908 to 1.2,q below 0.05 after correction for the 7 computed tests,no
+"Test 4 (ISUN + FOI, with control): Risk differs between municipality sizes",eta2_H 0.0522 (q = 0.00301),0.0195 to 0.121,q below 0.05 after correction for the 7 computed tests,yes
+"Test 5 (ISUN + FOI, with control): Wrong procurement procedure in the top fifth of risk",Mantel–Haenszel OR 0.718 (q = 0.842),0.198 to 2.61,q below 0.05 after correction for the 7 computed tests,no
+"Test 6 (ISUN + FOI, with control): Restrictive technical specifications",OR 0.808 (q = 0.462),0.585 to 1.12,q below 0.05 after correction for the 7 computed tests,no
+"Test 7 (ISUN + FOI, with control): Restrictive selection criteria",OR 1.1 (q = 0.752),0.82 to 1.48,q below 0.05 after correction for the 7 computed tests,no
 Test 8: breaches of ex-ante control,not computed,–,no target: missing ex-ante control is not counted as risk,not computed
 Named contractor inside inspected schools (ISUN),AUC 0.770,0.707 to 0.832,interval above 0.5,yes
 Named contractor inside inspected schools (ISUN + FOI),AUC 0.768,0.704 to 0.831,interval above 0.5,yes
-Inspected schools with a substantive violation (ISUN),AUC 0.723,0.656 to 0.774,interval above 0.5,yes
-Inspected schools with a substantive violation (ISUN + FOI),AUC 0.718,0.651 to 0.768,interval above 0.5,yes
-Projects of inspected schools (ISUN),AUC 0.723,0.656 to 0.774,interval above 0.5,yes
-Projects of inspected schools (ISUN + FOI),AUC 0.718,0.651 to 0.768,interval above 0.5,yes
-Municipal score and share of violations (rank correlation) (ISUN),Spearman -0.090,-0.253 to 0.072,interval above 0,no
-Municipal score and share of violations (rank correlation) (ISUN + FOI),Spearman -0.098,-0.261 to 0.062,interval above 0,no
+Inspected schools with a substantive violation (ISUN),AUC 0.611,0.553 to 0.663,interval above 0.5,yes
+Inspected schools with a substantive violation (ISUN + FOI),AUC 0.601,0.543 to 0.653,interval above 0.5,yes
+Projects of inspected schools (ISUN),AUC 0.611,0.553 to 0.663,interval above 0.5,yes
+Projects of inspected schools (ISUN + FOI),AUC 0.601,0.543 to 0.653,interval above 0.5,yes
+Municipal score and share of violations (rank correlation) (ISUN),Spearman 0.060,-0.105 to 0.230,interval above 0,no
+Municipal score and share of violations (rank correlation) (ISUN + FOI),Spearman 0.044,-0.125 to 0.214,interval above 0,no
